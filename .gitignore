@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite market cache (WAL mode files)
+market_cache.db
+market_cache.db-wal
+market_cache.db-shm
+
+# Environment variables / API keys (if you add them later)
+.env
+*.env
+
+# IDE & Editor settings
+.vscode/
+.idea/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
