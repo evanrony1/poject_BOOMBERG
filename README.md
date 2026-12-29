@@ -5,9 +5,6 @@ A keyboard-first financial market terminal built in Python with [Textual](https:
 Inspired by classic institutional terminals, **Boomberg** delivers fast ticker lookups, fundamental snapshots, 30-day trend sparklines, and OHLCV historical tables directly inside your terminal—no browser or paid API keys required.
 
 ![Boomberg Screenshot](screenshot.svg)
-<!-- Replace docs/screenshot.png with a real screenshot or GIF of your terminal running ASML.AS or BTC-USD -->
-
----
 
 ## Features
 
